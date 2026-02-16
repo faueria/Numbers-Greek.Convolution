@@ -1,6 +1,5 @@
 # MNIST/FashionMNIST Deep Learning Experiments
 #### By Nihal Sandadi
-Using 2 travel day
 I'm on Windows 11, python 3.10, 64 bit, Visual Studio 2022 community edition
 
 ## Setup
@@ -26,4 +25,5 @@ running task:
 2. Choose dataset (1 for MNIST, 2 for FashionMNIST): 2
 
 ## Link to Greek examples
+
 https://drive.google.com/drive/folders/12uKzooIIMKhBVubi0MywLwhy5ji4tJLh?usp=sharing
